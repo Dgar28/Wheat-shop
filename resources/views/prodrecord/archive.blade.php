@@ -34,7 +34,8 @@
                         </form>
                     </td>
             
-                    <td>
+                    <!--
+                 <td>
 
 
                         <form action="{{ route('productRecord.destroy', $productRecord) }}/restore" method="POST">
@@ -43,7 +44,7 @@
                              <input type="submit" value="Restore">
                         </form>
                     </td>
-
+!-->
                 </tr>
             @endforeach
         </tbody>

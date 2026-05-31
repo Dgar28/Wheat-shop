@@ -30,7 +30,7 @@ Route::get('/', function () {
 //ruta descarga archivos (se pone antes de las tipo resource)
 Route::get('product-descarga/{product}', [ProductController::class, 'descargar'])->name('product.descarga');
 Route::get('productRecord/archive', [ProductRecordController::class, 'archive']);
-Route::post('productRecord/{ProductRecord}/restore', [ProductRecordController::class, 'restore'])->withTrashed();
+//Route::post('productRecord/{ProductRecord}/restore', [ProductRecordController::class, 'restore'])->withTrashed();
 
 //rutas tablas (entidades)
 Route::resource('client', ClientController::class)->middleware('auth');
@@ -55,6 +55,6 @@ Route::middleware([
     'verified',
 ])->group(function () {
     Route::get('/dashboard', function () {
-        return view('welcome');
+        return view('dashboard');
     })->name('dashboard');
 });

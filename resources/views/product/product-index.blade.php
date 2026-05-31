@@ -36,4 +36,5 @@
         </tbody>
     </table>
     <a href="{{ route('product.create') }}" class="btn btn-primary" role="button"> Add Product</a>
+    <a href="{{ route('productRecord.index') }}" class="btn btn-primary" role="button"> Go to Records</a>
 </x-mi-layout>

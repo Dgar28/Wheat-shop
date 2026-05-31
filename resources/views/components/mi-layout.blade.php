@@ -106,6 +106,18 @@
                             <i class="fa fa-envelope me-lg-2"></i>
                             <span class="d-none d-lg-inline-flex">Message</span>
                         </a>
+
+                        <li class="menu-item">
+                                <a href="{{ route('provider.index') }}" target="" class="menu-link">
+                                    <div data-i18n="Analytics">Providers</div>
+                                </a>
+                        
+                                <li class="menu-item">
+                                <a href="{{ route('sale.index') }}" target="" class="menu-link">
+                                    <div data-i18n="Analytics">Sales</div>
+                                </a>
+
+
                         <div class="dropdown-menu dropdown-menu-end bg-secondary border-0 rounded-0 rounded-bottom m-0">
                             <a href="#" class="dropdown-item">
                                 <div class="d-flex align-items-center">
@@ -140,11 +152,23 @@
                             <a href="#" class="dropdown-item text-center">See all message</a>
                         </div>
                     </div>
+
                     <div class="nav-item dropdown">
                         <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
                             <i class="fa fa-bell me-lg-2"></i>
                             <span class="d-none d-lg-inline-flex">Notificatin</span>
                         </a>
+
+                        <li class="menu-item">
+                                <a href="{{ route('product.index') }}" target="" class="menu-link">
+                                    <div data-i18n="Analytics">Products</div>
+                                </a>
+                        
+                                <li class="menu-item">
+                                <a href="{{ route('client.index') }}" target="" class="menu-link">
+                                    <div data-i18n="Analytics">Clients</div>
+                                </a>
+
                         <div class="dropdown-menu dropdown-menu-end bg-secondary border-0 rounded-0 rounded-bottom m-0">
                             <a href="#" class="dropdown-item">
                                 <h6 class="fw-normal mb-0">Profile updated</h6>

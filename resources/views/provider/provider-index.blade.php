@@ -33,5 +33,7 @@
         </tbody>
     </table>
     <a href="{{ route('provider.create') }}" class="btn btn-primary" role="button"> Add Provider</a>
+    <a href="{{ route('typeProduct.index') }}" class="btn btn-primary" role="button"> Go to Details</a>
+
     
 </x-mi-layout>

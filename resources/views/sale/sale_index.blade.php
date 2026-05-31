@@ -35,4 +35,5 @@
         </tbody>
     </table>
     <a href="{{ route('sale.create') }}" class="btn btn-primary" role="button"> Add Sale</a>
+    <a href="{{ route('sale_detail.index') }}" class="btn btn-primary" role="button"> Go to Details</a>
 </x-mi-layout>
